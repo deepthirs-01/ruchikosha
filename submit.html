@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Recipe - Ruchikosha</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Ruchikosha</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="favorites.html">Favorites</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="submit.html" class="active">Submit Recipe</a>
+            </div>
+            <div class="nav-toggle">
+                <button id="darkModeToggle" class="theme-toggle">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Submit Recipe Section -->
+    <section class="submit-recipe">
+        <div class="container">
+            <div class="submit-header">
+                <h1>Share Your Recipe</h1>
+                <p>Contribute to our collection of traditional and fusion recipes. Your recipe could inspire others!</p>
+            </div>
+
+            <div class="submit-content">
+                <form id="recipeForm" class="recipe-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="recipeName">Recipe Name *</label>
+                            <input type="text" id="recipeName" name="recipeName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="category">Category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select a category</option>
+                                <option value="south-indian">South Indian</option>
+                                <option value="north-indian">North Indian</option>
+                                <option value="desserts">Desserts</option>
+                                <option value="beverages">Beverages</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Short Description *</label>
+                        <textarea id="description" name="description" rows="3" placeholder="Brief description of your recipe..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ingredients">Ingredients *</label>
+                        <textarea id="ingredients" name="ingredients" rows="6" placeholder="List all ingredients with quantities..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="instructions">Cooking Instructions *</label>
+                        <textarea id="instructions" name="instructions" rows="8" placeholder="Step-by-step cooking instructions..." required></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cookingTime">Cooking Time (minutes) *</label>
+                            <input type="number" id="cookingTime" name="cookingTime" min="1" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="imageUrl">Image URL</label>
+                            <input type="url" id="imageUrl" name="imageUrl" placeholder="https://example.com/image.jpg">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-submit">Submit Recipe</button>
+                        <button type="reset" class="btn-reset">Reset Form</button>
+                    </div>
+                </form>
+
+                <div class="submit-info">
+                    <h3>Tips for a Great Recipe</h3>
+                    <ul>
+                        <li>Be specific with ingredient quantities</li>
+                        <li>Include step-by-step instructions</li>
+                        <li>Add cooking tips and variations</li>
+                        <li>Use clear, descriptive language</li>
+                        <li>Include preparation and cooking time</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ruchikosha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

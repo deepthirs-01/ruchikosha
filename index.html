@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruchikosha - Ancient Fusion Food Recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Ruchikosha</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="favorites.html">Favorites</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="submit.html">Submit Recipe</a>
+            </div>
+            <div class="nav-toggle">
+                <button id="darkModeToggle" class="theme-toggle">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Ancient Fusion Flavors</h1>
+            <p>Explore traditional recipes with modern twists, passed down through generations</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for recipes...">
+                <button id="searchBtn">🔍</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Recipe Categories</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="south-indian">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop" alt="South Indian">
+                    <h3>South Indian</h3>
+                </div>
+                <div class="category-card" data-category="north-indian">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="North Indian">
+                    <h3>North Indian</h3>
+                </div>
+                <div class="category-card" data-category="desserts">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=300&fit=crop" alt="Desserts">
+                    <h3>Desserts</h3>
+                </div>
+                <div class="category-card" data-category="beverages">
+                    <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=400&h=300&fit=crop" alt="Beverages">
+                    <h3>Beverages</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="recipes">
+        <div class="container">
+            <h2>Featured Recipes</h2>
+            <div id="recipesGrid" class="recipes-grid">
+                <!-- Recipes will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ruchikosha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
